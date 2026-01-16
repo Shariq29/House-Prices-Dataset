@@ -1,6 +1,3 @@
-Here is a **clean, professional, GitHub-ready `README.md`** for your project.
-You can **copy-paste this directly** into GitHub.
-
 ---
 
 # 🏠 Housing Data Cleaning & Preprocessing (Google Colab)
